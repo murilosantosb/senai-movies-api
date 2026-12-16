@@ -1,0 +1,17 @@
+name: Minha primeira pipeline
+
+on: push
+
+jobs:
+  primeiro-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Exibir mensagem
+        run: echo "O GitHub Actions está funcionando!"
+
+      - name: Verificar sistema operacional
+        run: uname -a
+
+      - name: Verificar Docker
+        run: docker --version
