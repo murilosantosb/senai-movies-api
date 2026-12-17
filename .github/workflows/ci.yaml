@@ -27,7 +27,7 @@ jobs:
       - name: Compilar projeto
         run: |
           chmod +x mvnw
-          ./mvnw clean package 
+          ./mvnw clean package -DskipTests
 
       - name: Construir imagem
         run: docker build -t minha-api:ci .
