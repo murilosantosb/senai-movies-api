@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -25,7 +25,9 @@ jobs:
         run: docker --version
 
       - name: Compilar projeto
-        run: ./mvnw clean package
+        run: |
+          chmod +x mvnw
+          ./mvnw clean package 
 
       - name: Construir imagem
         run: docker build -t minha-api:ci .
