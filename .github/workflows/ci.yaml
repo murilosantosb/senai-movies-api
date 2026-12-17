@@ -24,6 +24,9 @@ jobs:
       - name: Verificar Docker
         run: docker --version
 
+      - name: Compilar projeto
+        run: ./mvnw clean package
+
       - name: Construir imagem
         run: docker build -t minha-api:ci .
 
