@@ -28,8 +28,8 @@ jobs:
       - name: Verificar Docker
         run: |
           docker --version
-          "$APP_NAME"
-          "$REPOSITORY_NAME"
+          echo "$APP_NAME"
+          echo "$REPOSITORY_NAME"
 
       - name: Compilar projeto
         run: |
